@@ -1,0 +1,11 @@
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\bin\Debug\student_result_calculater.exe.config
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\bin\Debug\student_result_calculater.exe
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\bin\Debug\student_result_calculater.pdb
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\obj\Debug\student_result_calculater.csproj.AssemblyReference.cache
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\obj\Debug\student_result_calculater.Form1.resources
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\obj\Debug\student_result_calculater.Properties.Resources.resources
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\obj\Debug\student_result_calculater.csproj.GenerateResource.cache
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\obj\Debug\student_result_calculater.csproj.CoreCompileInputs.cache
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\obj\Debug\student_result_calculater.exe
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\obj\Debug\student_result_calculater.pdb
+C:\Users\Juiweria\source\repos\student_result_calculater\student_result_calculater\obj\Debug\student_result_calculater.exe.config
